@@ -1,0 +1,171 @@
+<!doctype html><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit Exceptions Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f5f7;color:#1f2430;max-width:960px;margin:auto;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:12px}
+section{background:#fff;border-radius:8px;padding:14px}
+h2{font-size:14px;margin:0 0 10px} p{font-size:32px;margin:0}
+.row{display:grid;grid-template-columns:130px 1fr 28px;gap:8px;font-size:13px;margin:6px 0}
+i{display:block;height:14px;background:#2b6cb0}
+.wide{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{text-align:left;padding:5px;border-bottom:1px solid #ddd}
+</style>
+<h1>Audit Exceptions Dashboard</h1><p style="font-size:13px">Synthetic data</p>
+<div class="grid"><section><h2>Exceptions</h2><p>20</p></section><section><h2>Records to review</h2><p>20</p></section><section><h2>High risk</h2><p>8</p></section></div>
+<div class="grid"><section><h2>By test</h2><div class="row"><span>Unusual amount (ML)</span><div><i style="width:100%"></i></div><b>8</b></div><div class="row"><span>Invoice exceeds PO</span><div><i style="width:38%"></i></div><b>3</b></div><div class="row"><span>Paid more than once</span><div><i style="width:38%"></i></div><b>3</b></div><div class="row"><span>Invoice without PO</span><div><i style="width:25%"></i></div><b>2</b></div><div class="row"><span>Self approved journal</span><div><i style="width:25%"></i></div><b>2</b></div><div class="row"><span>Weekend posting</span><div><i style="width:25%"></i></div><b>2</b></div></section>
+<section><h2>By risk</h2><div class="row"><span>High</span><div><i style="width:100%"></i></div><b>8</b></div><div class="row"><span>Low</span><div><i style="width:100%"></i></div><b>8</b></div><div class="row"><span>Medium</span><div><i style="width:50%"></i></div><b>4</b></div></section>
+<section><h2>Top owners</h2><div class="row"><span>meena</span><div><i style="width:100%"></i></div><b>4</b></div><div class="row"><span>asha</span><div><i style="width:75%"></i></div><b>3</b></div><div class="row"><span>john</span><div><i style="width:75%"></i></div><b>3</b></div><div class="row"><span>ravi</span><div><i style="width:50%"></i></div><b>2</b></div><div class="row"><span>Vendor 20</span><div><i style="width:25%"></i></div><b>1</b></div><div class="row"><span>Vendor 12</span><div><i style="width:25%"></i></div><b>1</b></div><div class="row"><span>Vendor 34</span><div><i style="width:25%"></i></div><b>1</b></div><div class="row"><span>Vendor 11</span><div><i style="width:25%"></i></div><b>1</b></div></section></div>
+<section class="wide"><h2>All exceptions</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>record_id</th>
+      <th>owner</th>
+      <th>amount</th>
+      <th>risk</th>
+      <th>test</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IN0011</td>
+      <td>Vendor 20</td>
+      <td>53113.15</td>
+      <td>High</td>
+      <td>Invoice exceeds PO</td>
+    </tr>
+    <tr>
+      <td>IN0021</td>
+      <td>Vendor 12</td>
+      <td>16190.71</td>
+      <td>High</td>
+      <td>Invoice exceeds PO</td>
+    </tr>
+    <tr>
+      <td>IN0031</td>
+      <td>Vendor 34</td>
+      <td>3530.70</td>
+      <td>High</td>
+      <td>Invoice exceeds PO</td>
+    </tr>
+    <tr>
+      <td>IN0041</td>
+      <td>Vendor 11</td>
+      <td>14430.29</td>
+      <td>High</td>
+      <td>Invoice without PO</td>
+    </tr>
+    <tr>
+      <td>IN0051</td>
+      <td>Vendor 2</td>
+      <td>61039.46</td>
+      <td>High</td>
+      <td>Invoice without PO</td>
+    </tr>
+    <tr>
+      <td>IN0061</td>
+      <td>Vendor 5</td>
+      <td>19830.30</td>
+      <td>High</td>
+      <td>Paid more than once</td>
+    </tr>
+    <tr>
+      <td>IN0071</td>
+      <td>Vendor 17</td>
+      <td>7838.00</td>
+      <td>High</td>
+      <td>Paid more than once</td>
+    </tr>
+    <tr>
+      <td>IN0081</td>
+      <td>Vendor 13</td>
+      <td>41212.34</td>
+      <td>High</td>
+      <td>Paid more than once</td>
+    </tr>
+    <tr>
+      <td>JE0091</td>
+      <td>asha</td>
+      <td>7062.45</td>
+      <td>Medium</td>
+      <td>Self approved journal</td>
+    </tr>
+    <tr>
+      <td>JE0101</td>
+      <td>meena</td>
+      <td>30712.39</td>
+      <td>Medium</td>
+      <td>Self approved journal</td>
+    </tr>
+    <tr>
+      <td>JE0131</td>
+      <td>ravi</td>
+      <td>6327.16</td>
+      <td>Medium</td>
+      <td>Weekend posting</td>
+    </tr>
+    <tr>
+      <td>JE0141</td>
+      <td>asha</td>
+      <td>59248.26</td>
+      <td>Medium</td>
+      <td>Weekend posting</td>
+    </tr>
+    <tr>
+      <td>JE0078</td>
+      <td>meena</td>
+      <td>1286.19</td>
+      <td>Low</td>
+      <td>Unusual amount (ML)</td>
+    </tr>
+    <tr>
+      <td>JE0111</td>
+      <td>john</td>
+      <td>900000.00</td>
+      <td>Low</td>
+      <td>Unusual amount (ML)</td>
+    </tr>
+    <tr>
+      <td>JE0121</td>
+      <td>john</td>
+      <td>900000.00</td>
+      <td>Low</td>
+      <td>Unusual amount (ML)</td>
+    </tr>
+    <tr>
+      <td>JE0122</td>
+      <td>ravi</td>
+      <td>1107.92</td>
+      <td>Low</td>
+      <td>Unusual amount (ML)</td>
+    </tr>
+    <tr>
+      <td>JE0182</td>
+      <td>john</td>
+      <td>1277.14</td>
+      <td>Low</td>
+      <td>Unusual amount (ML)</td>
+    </tr>
+    <tr>
+      <td>JE0230</td>
+      <td>meena</td>
+      <td>1102.63</td>
+      <td>Low</td>
+      <td>Unusual amount (ML)</td>
+    </tr>
+    <tr>
+      <td>JE0274</td>
+      <td>meena</td>
+      <td>79996.08</td>
+      <td>Low</td>
+      <td>Unusual amount (ML)</td>
+    </tr>
+    <tr>
+      <td>JE0428</td>
+      <td>asha</td>
+      <td>79995.22</td>
+      <td>Low</td>
+      <td>Unusual amount (ML)</td>
+    </tr>
+  </tbody>
+</table></section>

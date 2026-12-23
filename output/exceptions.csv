@@ -1,0 +1,21 @@
+record_id,owner,amount,risk,test
+IN0011,Vendor 20,53113.15,High,Invoice exceeds PO
+IN0021,Vendor 12,16190.71,High,Invoice exceeds PO
+IN0031,Vendor 34,3530.7,High,Invoice exceeds PO
+IN0041,Vendor 11,14430.29,High,Invoice without PO
+IN0051,Vendor 2,61039.46,High,Invoice without PO
+IN0061,Vendor 5,19830.3,High,Paid more than once
+IN0071,Vendor 17,7838.0,High,Paid more than once
+IN0081,Vendor 13,41212.34,High,Paid more than once
+JE0091,asha,7062.45,Medium,Self approved journal
+JE0101,meena,30712.39,Medium,Self approved journal
+JE0131,ravi,6327.16,Medium,Weekend posting
+JE0141,asha,59248.26,Medium,Weekend posting
+JE0078,meena,1286.19,Low,Unusual amount (ML)
+JE0111,john,900000.0,Low,Unusual amount (ML)
+JE0121,john,900000.0,Low,Unusual amount (ML)
+JE0122,ravi,1107.92,Low,Unusual amount (ML)
+JE0182,john,1277.14,Low,Unusual amount (ML)
+JE0230,meena,1102.63,Low,Unusual amount (ML)
+JE0274,meena,79996.08,Low,Unusual amount (ML)
+JE0428,asha,79995.22,Low,Unusual amount (ML)
