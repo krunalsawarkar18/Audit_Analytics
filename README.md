@@ -24,5 +24,3 @@ The same record can appear under more than one test, so total amount can double 
 This version uses SQLite so it runs without setup. As practice, import the CSVs into
 PostgreSQL and run the queries in `tests.sql` there.
 
-## Not included yet
-VBA macro, LLM summaries, React/Node.js app, Alteryx, Azure/Databricks.
